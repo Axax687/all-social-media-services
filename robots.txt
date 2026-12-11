@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://axax687.github.io/all-social-media-services/sitemap.xml
